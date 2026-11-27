@@ -1,0 +1,39 @@
+1
+00:00:03,211 --> 00:00:10,678
+A Victorian iron-and-glass Wardian case sits on a winter slate sill, stratifying Scope
+
+2
+00:00:10,678 --> 00:00:15,801
+1, 2, and 3 emissions beside a ghost pane of the base year.
+
+3
+00:00:16,811 --> 00:00:19,936
+Switch to the Data quality lens to see
+
+4
+00:00:19,936 --> 00:00:24,541
+spend-based estimates clouding the upper Scope 3 canopy.
+
+5
+00:00:25,346 --> 00:00:31,079
+The Today panel flags a 6.1 percent structural change awaiting base-year restatement
+
+6
+00:00:31,079 --> 00:00:36,266
+and a decoupling warning where intensity fell while absolute emissions rose.
+
+7
+00:00:37,074 --> 00:00:40,965
+Open Pathway to compare Scope 1+2 market-based actuals
+
+8
+00:00:40,965 --> 00:00:44,784
+against the 4.2 percent linear contraction allowance.
+
+9
+00:00:45,599 --> 00:00:50,243
+Open Core report for the printable annual summary, where monthly tonnes
+
+10
+00:00:50,243 --> 00:00:53,709
+match the inventory list to the hundredth of a tonne.
